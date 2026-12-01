@@ -1,0 +1,2 @@
+-- F1. Lệnh CREATE TABLE promotions (xem đề). Chỉ tạo bảng promotions, không sửa bảng có sẵn.
+-- liệt kê các thể loại drama hoặc comedy có thời lượng từ 100 phút trở lên
