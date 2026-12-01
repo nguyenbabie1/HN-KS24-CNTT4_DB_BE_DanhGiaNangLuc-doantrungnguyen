@@ -1,14 +1,14 @@
 # Bài làm CinemaBox – Database + Backend
 
-Họ tên:
-Mã sinh viên:
-Lớp:
+Họ tên: Đoàn Trung Nguyên
+Mã sinh viên:PTIT-HN-015
+Lớp:HN-KS24-CNT4
 
 ## Pha 1 (không dùng AI)
 
 Tự đánh dấu phần đã xong trước mốc 1 (chỉ để GV tham khảo, không thay cho kết quả chấm):
 
-- [ ] I1  - [ ] I2  - [ ] I3  - [ ] Endpoint GET /api/bookings/{id}
+- [x] I1  - [x] I2  - [x] I3  - [ ] Endpoint GET /api/bookings/{id}
 - [ ] F1  - [ ] F2  - [ ] F3  - [ ] API khách hàng (tạo, xem, danh sách, validate, lỗi)
 
 Ghi chú (nếu có):
